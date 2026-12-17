@@ -1,5 +1,6 @@
 # DepanceAPP
 
+[![CI](https://github.com/MEHDImp4/DepanceAPP/actions/workflows/ci.yml/badge.svg)](https://github.com/MEHDImp4/DepanceAPP/actions/workflows/ci.yml)
 ![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
@@ -10,6 +11,15 @@
 **DepanceAPP** is an open-source, self-hosted personal finance manager built with React, Express, Prisma and MariaDB/MySQL.
 
 ![Dashboard Preview](https://github.com/user-attachments/assets/6a658dac-1b21-407f-893f-4fe3751737d1)
+
+## At a glance
+
+| Layer | Technology |
+| --- | --- |
+| Frontend | React, TypeScript |
+| API | Express |
+| Persistence | Prisma, MariaDB/MySQL |
+| Deployment | Docker Compose, Coolify |
 
 ## Features
 
@@ -204,3 +214,7 @@ DepanceAPP includes short-lived access tokens, rotating hashed refresh tokens, r
 ## License
 
 Distributed under the MIT License. See `LICENSE` for details.
+
+---
+
+[Developer portfolio](https://github.com/MEHDImp4) · [Issues](https://github.com/MEHDImp4/DepanceAPP/issues) · [Actions](https://github.com/MEHDImp4/DepanceAPP/actions)
